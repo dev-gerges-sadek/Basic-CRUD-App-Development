@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,350;0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-on-surface: var(--brand-on-surface);
+  --color-brand-on-surface-variant: var(--brand-on-surface-variant);
+  --color-brand-outline: var(--brand-outline);
+  --color-brand-outline-variant: var(--brand-outline-variant);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-on-primary: var(--brand-on-primary);
+  --color-brand-inverse-primary: var(--brand-inverse-primary);
+  --color-brand-error: var(--brand-error);
+  --color-brand-surface-container: var(--brand-surface-container);
+  --color-brand-surface-container-low: var(--brand-surface-container-low);
+  --color-brand-surface-container-lowest: var(--brand-surface-container-lowest);
+}
+
+:root {
+  /* Light Mode - Sleek Slate Theme */
+  --brand-surface: #f8fafc; /* Slate 50 tint */
+  --brand-on-surface: #0f172a; /* Deep Slate text */
+  --brand-on-surface-variant: #475569; /* Slate 600 secondary text */
+  --brand-outline: #cbd5e1; /* Slate 300 boundary */
+  --brand-outline-variant: #e2e8f0; /* Slate 200 light boundary */
+  --brand-primary: #0284c7; /* Vibrant Sky 600 hover trigger */
+  --brand-on-primary: #ffffff;
+  --brand-inverse-primary: #bae6fd; /* Sky 200 tint */
+  --brand-error: #ef4444; /* Clean system Red */
+  --brand-surface-container: #f1f5f9; /* Slate 100 inner wrap */
+  --brand-surface-container-low: #f8fafc; /* Subtle inner highlight */
+  --brand-surface-container-lowest: #ffffff;
+}
+
+.dark {
+  /* Dark Mode - Professional Studio Sleek Theme */
+  --brand-surface: #0f172a; /* Dark editor background */
+  --brand-on-surface: #f1f5f9; /* Off-white slate 100 text */
+  --brand-on-surface-variant: #94a3b8; /* Slate 400 secondary text */
+  --brand-outline: #1e293b; /* Sleek boundary slate-800 */
+  --brand-outline-variant: #334155; /* Slate-700 mid line */
+  --brand-primary: #38bdf8; /* Luminous Sky 400 */
+  --brand-on-primary: #0f172a;
+  --brand-inverse-primary: #075985; /* Dark Sky highlight */
+  --brand-error: #f43f5e; /* Crisp warning rose/red */
+  --brand-surface-container: #1e293b; /* Mid slate box */
+  --brand-surface-container-low: #0f172a; /* Deep core slate */
+  --brand-surface-container-lowest: #1e293b; /* Studio slate */
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "My Workspace",
+  "description": "A minimalist, productive digital journal and analytical workspace for tracking and organizing structured notes, reviews, and qualitative logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
